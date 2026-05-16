@@ -101,7 +101,7 @@ public class DemojpaApplication implements CommandLineRunner {
 	}
 
 	public void buscarTodos(){
-		Iterable<Categoria> categoria = repoCategoria.findAll():
+		Iterable<Categoria> categoria = repoCategoria.findAll();
 		for (Categoria cat : categoria)
 			System.out.println(cat.getNombre() + " " + cat.getDescripcion()); 
 	}
